@@ -83,14 +83,3 @@ docker attach lazycompose
 The interface and file editor support mouse control.
 
 To enable web mode, change the `TTYD_MODE` variable to `true` and go to `http://127.0.0.1:3333`
-
-### Make
-
-For local installation, use [Makefile](/Makefile) with pre-installed dependencies on a Debian-based system:
-
-```bash
-git clone https://github.com/Lifailon/lazycompose
-cd lazycompose
-make install
-COMPOSE_PATH=/home/lifailon/docker lazycompose
-```
